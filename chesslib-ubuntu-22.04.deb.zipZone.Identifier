@@ -1,0 +1,4 @@
+[ZoneTransfer]
+ZoneId=3
+ReferrerUrl=https://github.com/julien-tierny/chess-referee-bin?tab=readme-ov-file
+HostUrl=https://raw.githubusercontent.com/julien-tierny/chess-referee-bin/refs/heads/main/packages/ubuntu/chesslib-ubuntu-22.04.deb.zip

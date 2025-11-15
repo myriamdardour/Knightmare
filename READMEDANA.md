@@ -1,0 +1,38 @@
+TO-DO:
+
+Done:
+- remove debug lines - openings debug
+- organize (read, openings in read and move)
+- attacks in evaluate move
+- check by promotion
+- debug strategy - avoid repeated sequences
+- debug strategy - change board color after applyMove/undoLastMove
+- change nowhereToGo by adding undoMove to the board
+- debug: collecting pieces (test 11) - pointer to wrong piece at a8 for some reason: turned out to be an issue with castling, the rooks original position in the board (e.g. board[0][0]) was not changed to nullptr!!! so castling led to a pointer to the rook at its original position leading to impossible moves
+- try to checkmate, play random otherwise
+- remove commented out tests from main
+- check for checkmate against opponent
+- check for check against opponent
+- vector with all possible moves
+- applyMove en passant
+- random move:
+    - promotions (if got to 1 or 8)
+    - castling (add to kings moves if legal)
+- check rules in move
+    - illegal move
+        - illegal castling (K R have moved or a piece between or under check)
+        - escape check
+        - pawn move diagonally only if taking (regular or en passant - e.g. pawns at a2 (w) and b4 (b), then a2a4, b4a3 takes Pa4)
+        - square occupied by our piece
+        - piece in the way
+        - opens check
+    - causing a draw
+        - 50-move: add count for # of moves since last piece was taken or pawn moved
+        - dead posiiton: k vs k, k vs b+k, k vs n+k
+        - stalemate: make a board with the proposed move, see if opponent's king in check, if not, see if opponent has any possible moves, no - stalemate
+        - threefold: add a board history to board: for each board state, there is a string representing it. the board object has a vector of states. we check if the future state (afte the move is in the vector twice already)
+- create test files
+- possibleMoves for all pieces in pieces.cpp
+- debug (main, read, board)
+- remove debug lines
+- organize
